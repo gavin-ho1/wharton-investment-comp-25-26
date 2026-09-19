@@ -1,9 +1,16 @@
 # Wharton Investment Competition Codebase
-
-## This repository contains all stock filtering, portfolio allocation strategies, backesting, and projections used by The Hotchkiss School's Team, Bullish Bearcats, in the 2025-2026 [Wharton Global High School Investment Competition](https://globalyouth.wharton.upenn.edu/competitions/investment-competition/) along with detailed descriptions of each part of the code. This repository will go public after the final report submission date. As of January 27, 2026, our team was selected as [Semifinalists](https://globalyouth.wharton.upenn.edu/news/a-winning-season-thousands-of-teams-bigger-stakes-and-the-top-50-2026-investment-competition-teams-revealed/#:~:text=Bullish%20Bearcats%3A%C2%A0The%20Hotchkiss%20School%2C%20Connecticut%2C%20U.S.), placing us among the top 50 teams worldwide and advancing us to the Semifinal Round.
+## About
+This repository contains all stock filtering, portfolio allocation strategies, backesting, and projections used by The Hotchkiss School's Team, Bullish Bearcats, in the 2025-2026 [Wharton Global High School Investment Competition](https://globalyouth.wharton.upenn.edu/competitions/investment-competition/) along with detailed descriptions of each part of the code. This repository will go public after the final report submission date. As of January 27, 2026, our team was selected as [Semifinalists](https://globalyouth.wharton.upenn.edu/news/a-winning-season-thousands-of-teams-bigger-stakes-and-the-top-50-2026-investment-competition-teams-revealed/#:~:text=Bullish%20Bearcats%3A%C2%A0The%20Hotchkiss%20School%2C%20Connecticut%2C%20U.S.), placing us among the top 50 teams worldwide and advancing us to the Semifinal Round.
 
 It contains a multi-phase quantitative investing workflow designed to identify promising stocks, construct an optimized portfolio, and project its future performance. The entire process is configurable via the `config.yaml` file. It also contains the code we used to generate various graphs and tables used in our final report.
 
+<a href="https://www.star-history.com/?repos=gavin-ho1%2Fwharton-investment-comp&type=date&legend=bottom-right">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=gavin-ho1/wharton-investment-comp&type=date&theme=dark&legend=bottom-right" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=gavin-ho1/wharton-investment-comp&type=date&legend=bottom-right" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=gavin-ho1/wharton-investment-comp&type=date&legend=bottom-right" />
+ </picture>
+</a>
 
 ## Citation and Use in Research or Competitions
 

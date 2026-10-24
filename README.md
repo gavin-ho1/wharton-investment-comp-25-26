@@ -26,7 +26,7 @@ appropriate attribution is strongly requested when this work is used in:
 
 If you use this codebase, please cite it as:
 
-```
+```bibtex
 @misc{wharton_investment_competition_2026,
   author = {Ho, Gavin},
   title = {Wharton Investment Competition Codebase},

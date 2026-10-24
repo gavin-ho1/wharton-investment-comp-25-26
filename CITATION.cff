@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this codebase, please cite it as below."
+type: software
+title: "Wharton Investment Competition Codebase"
+authors:
+  - family-names: "Ho"
+    given-names: "Gavin"
+license: MIT
+repository-code: "https://github.com/gavin-ho1/wharton-investment-comp/"
+url: "https://github.com/gavin-ho1/wharton-investment-comp/"
+preferred-citation:
+  type: generic
+  title: "Wharton Investment Competition Codebase"
+  authors:
+    - family-names: "Ho"
+      given-names: "Gavin"
+  year: 2026
+  url: "https://github.com/gavin-ho1/wharton-investment-comp/"

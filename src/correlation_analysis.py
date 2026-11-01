@@ -250,7 +250,7 @@ def visualize_correlation_graph(hybrid_scores, correlation_matrix, min_threshold
     # --- Node Attributes ---
     # 1. Sector Colors
     unique_sectors = sorted(hybrid_scores['Sector'].dropna().unique())
-    colors = plt.cm.get_cmap('tab20', len(unique_sectors))
+    colors = plt.colormaps['tab20'].resampled(len(unique_sectors))
     sector_color_map = {sector: colors(i) for i, sector in enumerate(unique_sectors)}
     node_colors = [sector_color_map.get(hybrid_scores.loc[t, 'Sector'], 'grey') for t in G.nodes()]
 

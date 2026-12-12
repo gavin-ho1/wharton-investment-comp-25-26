@@ -10,11 +10,11 @@ This repository contains all stock filtering, portfolio allocation strategies, b
 
 It contains a multi-phase quantitative investing workflow designed to identify promising stocks, construct an optimized portfolio, and project its future performance. The entire process is configurable via the `config.yaml` file. It also contains the code we used to generate various graphs and tables used in our final report.
 
-<a href="https://www.star-history.com/?repos=gavin-ho1%2Fwharton-investment-comp&type=date&legend=bottom-right">
+<a href="https://www.star-history.com/?repos=gavin-ho1%2Fwharton-investment-comp-25-26&type=date&legend=bottom-right">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=gavin-ho1/wharton-investment-comp&type=date&theme=dark&legend=bottom-right" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=gavin-ho1/wharton-investment-comp&type=date&legend=bottom-right" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=gavin-ho1/wharton-investment-comp&type=date&legend=bottom-right" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=gavin-ho1/wharton-investment-comp-25-26&type=date&theme=dark&legend=bottom-right" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=gavin-ho1/wharton-investment-comp-25-26&type=date&legend=bottom-right" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=gavin-ho1/wharton-investment-comp-25-26&type=date&legend=bottom-right" />
  </picture>
 </a>
 
@@ -37,7 +37,7 @@ If you use this codebase, please cite it as:
   author = {Ho, Gavin},
   title = {Wharton Investment Competition Codebase},
   year = {2026},
-  url = {https://github.com/gavin-ho1/wharton-investment-comp/}
+  url = {https://github.com/gavin-ho1/wharton-investment-comp-25-26/}
 }
 ```
 

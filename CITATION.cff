@@ -6,8 +6,8 @@ authors:
   - family-names: "Ho"
     given-names: "Gavin"
 license: MIT
-repository-code: "https://github.com/gavin-ho1/wharton-investment-comp/"
-url: "https://github.com/gavin-ho1/wharton-investment-comp/"
+repository-code: "https://github.com/gavin-ho1/wharton-investment-comp-25-26/"
+url: "https://github.com/gavin-ho1/wharton-investment-comp-25-26/"
 preferred-citation:
   type: generic
   title: "Wharton Investment Competition Codebase"
@@ -15,4 +15,4 @@ preferred-citation:
     - family-names: "Ho"
       given-names: "Gavin"
   year: 2026
-  url: "https://github.com/gavin-ho1/wharton-investment-comp/"
+  url: "https://github.com/gavin-ho1/wharton-investment-comp-25-26/"
